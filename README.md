@@ -224,7 +224,7 @@ This report reviews quantitative aspects of scientific research on trees, plants
 
 ###### Since then, my data analysis career journey has pursued in road safety, cancer genomics, education, and insurance; and prompted exploring business intelligence and data wrangling tools such as [REST-API](https://www.google.com/search?q=rest-api), [GraphQL](https://graphql.org/), [PowerBI](https://powerbi.microsoft.com/), [Smartsheet](https://smartsheet.com/), albeit with the aid of AI tools. 
 
-###### My latest area of interest is using Lean-based problem solving strategies (primarily [A3](https://www.google.com/search?q=A3-thinking), [Kanban](https://www.google.com/search?q=kanban), and [Root Cause Analysis](https://www.google.com/search?q=root-cause-analysis)) to support an Agile mindset. I’m looking forward to applying these concepts to bring together my cross-domain experience and build more resilient data streaming solutions.
+###### My latest area of interest is learning Lean-based problem solving strategies (primarily [A3](https://www.google.com/search?q=A3-thinking), [Kanban](https://www.google.com/search?q=kanban), and [Root Cause Analysis](https://www.google.com/search?q=root-cause-analysis)) to support an Agile mindset. I’m looking forward to applying these concepts to bring together my cross-domain experience and build more resilient data streaming solutions.
 
 ##### . . / f u n _ f @ c t $
 ###### - My first email, registered in 1999, was an MS-DOS-based powered by [Pegasus Mail](http://www.pmail.com/overviews/ovw_pmail.htm). 
