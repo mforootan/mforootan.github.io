@@ -222,7 +222,9 @@ This report reviews quantitative aspects of scientific research on trees, plants
 
 ###### After relocating to the United States, I initially joined the IT-agribusiness sector, but after a while realized that my knowledge in statistics and coding was perilously out of date. This founded an incentive to join a data science boot camp and add [Python](https://www.python.org/) and [R](https://www.r-project.org/) languages to my set of skills; followed by [SQL](https://www.w3schools.com/sql/) and [Tableau](https://www.tableau.com/) for business intelligence purposes after rejoining the job market. 
 
-###### Since then, my data analysis career journey in road safety, cancer genomics, and education industry has prompted exploring business management and data wrangling tools such as [REST-API](https://www.google.com/search?q=rest-api), [GraphQL](https://graphql.org/), [PowerBI](https://powerbi.microsoft.com/), [Smartsheet](https://smartsheet.com/), albeit with the aid of AI tools, and I'm looking forward to reconciling my cross-domain experience to develop solutions for seamless and robust data streaming.
+###### Since then, my data analysis career journey has pursued in road safety, cancer genomics, education, and insurance industry; and prompted exploring business intelligence and data wrangling tools such as [REST-API](https://www.google.com/search?q=rest-api), [GraphQL](https://graphql.org/), [PowerBI](https://powerbi.microsoft.com/), [Smartsheet](https://smartsheet.com/), albeit with the aid of AI tools. 
+
+###### My latest area of interest is using Lean-based problem solving strategies (primarily [A3](https://www.google.com/search?q=A3-thinking), [Kanban](https://www.google.com/search?q=kanban), and [Root Cause Analysis](https://www.google.com/search?q=root-cause-analysis)) to support an Agile mindset. I’m looking forward to applying these concepts to bring together my cross-domain experience and build more resilient data streaming solutions.
 
 ##### . . / f u n _ f @ c t $
 ###### - My first email, registered in 1999, was an MS-DOS-based powered by [Pegasus Mail](http://www.pmail.com/overviews/ovw_pmail.htm). 
