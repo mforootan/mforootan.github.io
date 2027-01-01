@@ -210,7 +210,8 @@ This report reviews quantitative aspects of scientific research on trees, plants
 [Back to top](#massihub)
 
 ---
-##### ~ / m y _ l i f e / i n _ z e r o e s _ a n d _ o n e $
+
+>~ / m y _ l i f e / i n _ z e r o e s _ a n d _ o n e $
 
 ###### I stepped into the programming world in my teenage years with a [CASIO FX-702P](https://www.google.com/search?q=casio+fx+702p) calculator. Equipped with a collection of built-in math functions and a BASIC programming language environment, it was a suitable tool for those who were interested in automating simple to semi-complex math problems. When 8-bit home computers became popular (for dual use of gaming and programming), my pick was a [ZX-Spectrum +2](https://www.google.com/search?q=zx+spectrum+%2B2), pretty much for the same trend of programming interests. 
 
@@ -226,7 +227,8 @@ This report reviews quantitative aspects of scientific research on trees, plants
 
 ###### My latest area of interest is learning Lean-based problem solving strategies (primarily [A3](https://www.google.com/search?q=A3-thinking), [Kanban](https://www.google.com/search?q=kanban), and [Root Cause Analysis](https://www.google.com/search?q=root-cause-analysis)) to support an Agile mindset. I’m looking forward to applying these concepts to bring together my cross-domain experience and build more resilient data streaming solutions.
 
-##### . . / f u n _ f @ c t $
+>. . / f u n _ f @ c t $
+
 ###### - My first email, registered in 1999, was an MS-DOS-based powered by [Pegasus Mail](http://www.pmail.com/overviews/ovw_pmail.htm). 
 ###### - I was among the first round of [Blogger](http://massihforootan.blogspot.com/) users who were invited by Google to register for Gmail in 2004 ([Story](https://www.theguardian.com/technology/blog/2004/apr/21/bloggerusersg)). Despite a wide range of usernames being available (including both my first and last name individually), I preferred to coin the very fourteen-character username I already had with Yahoo since 1999 (registered a few days after the Pegasus one) as my online identity. 
 ###### - Since then, I have owned email addresses with .net, .com, .ac.uk, .ac.ir, .gov, .org, and .edu domains; in that order.
